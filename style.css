@@ -1,0 +1,40 @@
+body{
+    margin: 0;
+    background-color:hsl(47, 88%, 63%) ;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+
+}
+.foto{
+    height: 20px;
+    width: 30px;
+}
+
+button{
+    background-color: hsl(47, 88%, 63%) ;
+    border: none;
+    font-size: larger;
+    font-weight: bold;
+    border-radius: 5px;
+}
+.dedadiv{
+    background-color:hsl(0, 0%, 100%) ;
+    border-radius: 60px;
+    justify-content: center;
+    align-items: center;
+    width: 333px;
+    padding: 20px;
+    height: 555px;
+    
+    
+
+}
+.small{
+ font-size: smaller;
+}
+.greg{
+    width: 1em;
+    height: 1em;
+}
